@@ -1,1 +1,1 @@
-{"date":"2026-12-24","generated_at":"2026-12-24T15:15:31+09:00","demo":false,"count":1,"items":[{"name":"마이다 베일(MAIDA VALE)","category":"베이커리","subtype":"제과점","biz_type":"제과점영업","permit_date":"2026-12-22","road_addr":"대전광역시 유성구 동서대로656번길 31-9, 지상1층 (용계동)","lot_addr":"대전광역시 유성구 용계동 665-7 지상1층","gu":"유성구","dong":"용계동","lat":36.330771,"lng":127.336541}]}
+{"date": "2026-12-25", "failed": true, "count": 0, "items": [], "detail": [], "summary": {}, "error": "인허가 API 수집 실패"}
