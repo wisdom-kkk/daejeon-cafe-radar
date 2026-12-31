@@ -1,1 +1,1 @@
-{"date": "2026-12-30", "failed": true, "count": 0, "items": [], "detail": [], "summary": {}, "error": "인허가 API 수집 실패"}
+{"date":"2026-12-31","generated_at":"2026-12-31T15:34:46+09:00","demo":false,"count":1,"items":[{"name":"정동커피","category":"카페","subtype":"기타","biz_type":"기타","permit_date":"2026-12-28","road_addr":"대전광역시 동구 대전로815번길 51, 1층 (정동)","lot_addr":"대전광역시 동구 정동 39-43","gu":"동구","dong":"정동","lat":36.334077,"lng":127.43044}]}
