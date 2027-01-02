@@ -1,1 +1,1 @@
-{"date": "2027-01-01", "failed": true, "count": 0, "items": [], "detail": [], "summary": {}, "error": "인허가 API 수집 실패"}
+{"date":"2027-01-02","generated_at":"2027-01-02T15:34:25+09:00","demo":false,"count":1,"items":[{"name":"코끼리카페 신탄진점","category":"카페","subtype":"커피숍","biz_type":"커피숍","permit_date":"2026-12-30","road_addr":"대전광역시 대덕구 대청로 59, 1층 (신탄진동)","lot_addr":"대전광역시 대덕구 신탄진동 692-1","gu":"대덕구","dong":"신탄진동","lat":36.453134,"lng":127.434945}]}
